@@ -7,7 +7,6 @@
 [![Milvus](https://img.shields.io/badge/Milvus-2.4-00A1EA?logo=milvus&logoColor=white)](https://milvus.io/)
 [![Tests](https://img.shields.io/badge/tests-192-2ea44f)](backend/tests)
 [![Eval](https://img.shields.io/badge/eval-116%20cases-2ea44f)](eval)
-[![docs](https://github.com/cicisay/TradeRAG/actions/workflows/docs-guard.yml/badge.svg)](https://github.com/cicisay/TradeRAG/actions/workflows/docs-guard.yml)
 [![syntax](https://github.com/cicisay/TradeRAG/actions/workflows/syntax.yml/badge.svg)](https://github.com/cicisay/TradeRAG/actions/workflows/syntax.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![GitHub](https://img.shields.io/badge/github-cicisay-181717?logo=github&logoColor=white)](https://github.com/cicisay)
@@ -387,7 +386,7 @@ foreign-trade-rag/
 - 跨语言检索中 hybrid 召回低于纯向量（0.72 vs 0.92），融合权重尚未按语言调优。
 - OCR 质量依赖扫描件清晰度；低置信度结果会标记人工抽检，但不保证全对。
 - Langfuse 固定 v2 轻量栈（v3 需要 ClickHouse）。
-- CI 只覆盖语法检查与文档守卫；完整测试与评测仍需本地执行。
+- CI 只覆盖语法检查；完整测试与评测仍需本地执行。
 - 演示账号、`SECRET_KEY`、Compose 中的默认口令必须在上线前替换。
 
 ## 参与贡献
